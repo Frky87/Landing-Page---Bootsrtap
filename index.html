@@ -33,6 +33,34 @@
             color        : #fff;
             text-shadow: 0px 0px;  
         }
+        .service-style {
+            margin-top: 15px;
+            background-color: #fafbfc;
+        }
+        .text-green{
+            color: #00bd8e;
+        }
+        .bg-red{
+            background-color: red;
+        }
+        h2:before,
+        h2:after{
+            background-color: #0b9b6b;
+            content: "";
+            display: inline-block;
+            height: 1px;
+            position: relative;
+            vertical-align: middle;
+            width: 50%;
+        }
+        h2::before{
+            right: 0.5em;
+            margin-left: -50%;
+        }
+        h2::after{
+            left: 0.5em;
+            margin-right: -50%;
+        }
     </style>
 </head>
 
@@ -80,8 +108,47 @@
     </section>
 
     <!--Service-->
-    <section id="services">
-        Services
+    <section id="services" class="container-fluid service-style">
+        <div class="row text-center">
+            <div class="col-12">
+                <h2 class="display-4">Mengapa memilih kami?</h2>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <span class="fa-stack fa-2x">
+                    <i class="fas fa-circle fa-stack-2x text-green"></i>
+                    <i class="fas fa-list-ol fa-stack-1x text-white"></i>
+                </span>
+                <h3 class="text-green">Fasilitas Oke</h3>
+                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <span class="fa-stack fa-2x">
+                    <i class="fas fa-circle fa-stack-2x text-green"></i>
+                    <i class="fas fa-laptop-code fa-stack-1x text-white"></i>
+                </span>
+                <h3 class="text-green">Modul Lengkap</h3>
+                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <span class="fa-stack fa-2x">
+                    <i class="fas fa-circle fa-stack-2x  text-green"></i>
+                    <i class="fas fa-money-bill fa-stack-1x text-white"></i>
+                </span>
+                <h3 class="text-green">Biaya Terjangkau</h3>
+                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-3">
+                <span class="fa-stack fa-2x">
+                    <i class="fas fa-circle fa-stack-2x  text-green"></i>
+                    <i class="fas fa-chart-line fa-stack-1x text-white"></i>
+                </span>
+                <h3 class="text-green">Terarah</h3>
+                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry.</p>
+            </div>
+            <div class="col-12 pt-3 mb-5">
+                <a class="btn text-white bg-red btn-lg" target="_blank" href="#" role="button">Service Lainnya</a>
+            </div>
+        </div>
     </section>
 
     <!--Product-->
@@ -113,5 +180,6 @@
     <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.min.js"
         integrity="sha384-wfSDF2E50Y2D1uUdj0O3uMBJnjuUD4Ih7YwaYd1iqfktj0Uod8GCExl3Og8ifwB6"
         crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/605e204110.js" crossorigin="anonymous"></script>
 </body>
 </html>
